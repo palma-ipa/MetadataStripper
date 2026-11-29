@@ -5,6 +5,7 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.1-7F52FF?logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
 ![Offline](https://img.shields.io/badge/Network%20access-none-2E7D32)
+![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue)
 
 **Remove the hidden data from your photos — without changing a single pixel.**
 
@@ -127,3 +128,9 @@ app/src/main/java/app/metastripper/
 No internet permission, no analytics, no accounts, no cloud. All processing happens on your
 device, and the app never touches the original file. The only permission beyond file sharing
 is `ACCESS_MEDIA_LOCATION`, used to *show* you location metadata that will be removed.
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0**. You may use, modify
+and distribute it under the terms of that license; derivative works must also be released
+under GPL-3.0. See [LICENSE](LICENSE) for the full text.

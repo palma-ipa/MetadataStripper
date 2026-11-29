@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- photo frame -->
+    <path
+        android:pathData="M36,32H66A6,6 0,0 1,72 38V64A6,6 0,0 1,66 70H36A6,6 0,0 1,30 64V38A6,6 0,0 1,36 32Z"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFFFF"
+        android:fillColor="#00000000" />
+    <!-- mountains -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M35,64L46,49L53,58L58,52.5L67,64Z" />
+    <!-- sun -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54.5,42.5a4.5,4.5 0,1 0,9 0a4.5,4.5 0,1 0,-9 0z" />
+    <!-- shield badge: outline in background colour to separate it from the frame -->
+    <path
+        android:fillColor="#FFFFC857"
+        android:strokeColor="#FF0D5C54"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:pathData="M71,53L82,57.5V66C82,73.5 77,78.5 71,81C65,78.5 60,73.5 60,66V57.5Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF0B4F48"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M65.5,67L69.5,71L76.5,63" />
+</vector>

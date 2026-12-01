@@ -14,7 +14,6 @@ when you took them, your device model, timestamps, author details, embedded thum
 even a second image hidden inside the file. Metadata Stripper removes all of that, writes a
 clean copy, and then scans the result again to prove nothing was left behind.
 
-![Metadata Stripper screenshot](docs/screenshot.jpg)
 
 > **Built with AI assistance.** This project was "vibecoded": designed, implemented and
 > documented through an iterative conversation with Claude. It is a real, tested Android
